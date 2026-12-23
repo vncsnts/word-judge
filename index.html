@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Word Judge</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark;
+    --canvas: light-dark(#F7F3EA, #161513); --card: light-dark(#FFFDF8, #22201C); --line: light-dark(#E2DACA, #3A362F);
+    --text: light-dark(#23201B, #F2EEE6); --soft: light-dark(#5C554A, #BDB5A7);
+    --accent: light-dark(#1F5E63, #7CC4C4); --on-accent: light-dark(#FFFFFF, #0F2224); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--text); font: 17px/1.5 system-ui, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 48px 20px; display: grid; gap: 24px; }
+  header { display: flex; gap: 16px; align-items: center; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { margin: 0; font-size: 30px; line-height: 1.2; }
+  header p { margin: 4px 0 0; color: var(--soft); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+  h2 { margin: 0 0 12px; font-size: 19px; }
+  a.button { display: block; padding: 14px; border-radius: 14px; background: var(--accent); color: var(--on-accent);
+    font-weight: 600; text-align: center; text-decoration: none; }
+  ol { margin: 16px 0 0; padding-left: 22px; color: var(--soft); }
+  li + li { margin-top: 6px; }
+  body.android #android { order: -1; } body.android header { order: -2; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div><h1>Word Judge</h1><p>Check Scrabble words and keep your score. Works offline.</p></div>
+  </header>
+  <section id="iphone">
+    <h2>iPhone</h2>
+      <a class="button" href="https://testflight.apple.com/join/TdxYMmmq">Get it on iPhone</a>
+      <ol><li>Install Apple's free TestFlight app when asked.</li><li>Come back and tap the button again.</li><li>Tap Accept, then Install.</li></ol>
+  </section>
+  <section id="android">
+    <h2>Android</h2>
+    <a class="button" href="WordJudge.apk" download>Download for Android</a>
+    <ol><li>Open the downloaded file.</li><li>If your phone asks, allow your browser to install apps.</li><li>Tap Install. Android may warn you because it isn't from the Play Store.</li></ol>
+  </section>
+</main>
+<script>
+  if (/Android/i.test(navigator.userAgent)) document.body.classList.add("android");
+</script>
+</body>
+</html>
