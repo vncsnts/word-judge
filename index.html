@@ -22,7 +22,9 @@
   h2 { margin: 0 0 12px; font-size: 19px; }
   a.button { display: block; padding: 14px; border-radius: 14px; background: var(--accent); color: var(--on-accent);
     font-weight: 600; text-align: center; text-decoration: none; }
+  a.button + a.button { margin-top: 10px; }
   ol { margin: 16px 0 0; padding-left: 22px; color: var(--soft); }
+  .note { margin: 16px 0 0; color: var(--soft); }
   li + li { margin-top: 6px; }
   body.android #android { order: -1; } body.android header { order: -2; }
 </style>
@@ -40,8 +42,10 @@
   </section>
   <section id="android">
     <h2>Android</h2>
-    <a class="button" href="WordJudge.apk" download>Download for Android</a>
-    <ol><li>Open the downloaded file.</li><li>If your phone asks, allow your browser to install apps.</li><li>Tap Install. Android may warn you because it isn't from the Play Store.</li></ol>
+    <a class="button" href="https://groups.google.com/g/word-judge-testers">1. Join the testers' group</a>
+    <a class="button" href="https://play.google.com/apps/testing/com.vincecarlosantos.wordjudge">2. Get it on Google Play</a>
+    <ol><li>Tap Join the testers' group, then Join group. Use the same Google account as your Play Store.</li><li>Come back and tap Get it on Google Play, then Become a tester. Follow the link there to install.</li></ol>
+    <p class="note">Got Word Judge from this page before? Uninstall it first. That clears its score.</p>
   </section>
 </main>
 <script>
